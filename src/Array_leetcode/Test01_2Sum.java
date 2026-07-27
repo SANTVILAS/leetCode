@@ -1,4 +1,4 @@
-package module01_Array_Pwskills;
+package Array_leetcode;
 
 public class Test01_2Sum {
 
